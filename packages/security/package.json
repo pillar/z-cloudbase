@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@z-cloudbase/contracts": "workspace:*",
-    "hono": "^4.13.16",
-    "jose": "^6.2.14"
+    "hono": "^5.0.3",
+    "jose": "^6.3.1"
   },
   "devDependencies": {
     "@z-cloudbase/testing": "workspace:*",
